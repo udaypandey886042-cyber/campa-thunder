@@ -1,0 +1,8 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Local archives
+*.zip
